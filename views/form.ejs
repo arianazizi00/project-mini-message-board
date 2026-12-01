@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title><%= title %></title>
+        <link rel="stylesheet" href="/form.css"> 
+        <link rel="stylesheet" href="/index.css"> 
+    </head>
+    <body>
+        <%- include('navbar', { links: links }) %>
+        <div class="send-new-message">
+
+            <form action="/new" method="post">
+                <h1>New message</h1>
+                <label for="user">User</label>
+                <input type="text" name="messageUser" id="user">
+                
+                <label for="messageText">Message</label>
+                <input type="text" name="messageText" id="messageText">
+                
+                <button type="submit">Submit</button>
+            </form>        
+        </div>
+        </body>
+</html>
+

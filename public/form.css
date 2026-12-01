@@ -1,0 +1,46 @@
+form{
+    border: 2px solid darkblue;
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    align-items: center;
+    padding: 20px;
+}
+
+.send-new-message{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    background: darkblue;
+    padding: 0.5em;
+    gap: 20px;
+}
+
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    
+}
+
+
+input, label{
+    width: 350px;
+    padding: 0.5em;
+}
+
+label{
+    margin-top: 15px;
+}
+
+button{
+    margin-top: 20px;
+    padding: 0.5em;
+    width: 350px;
+}

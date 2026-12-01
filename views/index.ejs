@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title><%= title  %></title>
+        <link rel="stylesheet" href="/index.css"> 
+        <link rel="stylesheet" href="/form.css"> 
+    </head>
+    <body>
+        <%- include('navbar', { links: links }) %>
+
+        <h2>User message details</h2>
+        <div class="user-details">
+            <ul class="messages-container">
+                <% messages.forEach((message) => { %>
+                    <li class="message-card">
+
+                        <ul class="user-message-details">
+                            <li>User: <%= message.user %></li>
+                            <li>Message: <%= message.text %></li>
+                            <li>Added on: <%= message.added %></li>
+                        </ul>
+                    </li>
+                <% }); %>
+            </ul>
+        </div>
+    </body>
+</html>
