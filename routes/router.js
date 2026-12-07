@@ -1,32 +1,10 @@
 const { Router } = require("express");
-
 const router = Router();
+const controller = require("../controllers/controller");
 
-const messages = [
-    {
-        text: "Hi there!",
-        username: "Amando",
-        added: new Date().toISOString().split(".")[0].replace("T", ",")
-    },
-    {
-        text: "Hello World!",
-        username: "Charles",
-        added: new Date().toISOString().split(".")[0].replace("T", ",")
-    }
-];
+router.get("/", controller.getMessages);
+router.get("/new", controller.getNewMessageForm);
+router.post("/new", controller.createMessages);
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-module.exports = {router, messages};
+module.exports = router;

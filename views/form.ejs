@@ -11,10 +11,10 @@
             <form action="/new" method="post">
                 <h1>New message</h1>
                 <label for="username">User</label>
-                <input type="text" name="messageUser" id="user">
+                <input type="text" name="messageUser" id="messageUser" required>
                 
                 <label for="messageText">Message</label>
-                <input type="text" name="messageText" id="messageText">
+                <textarea name="messageText" id="messageText" required></textarea>
                 
                 <button type="submit">Submit</button>
             </form>        
